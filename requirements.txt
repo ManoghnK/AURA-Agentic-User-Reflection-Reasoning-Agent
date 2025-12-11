@@ -1,0 +1,41 @@
+# ============================================================================
+# AURA Backend Requirements
+# Python 3.10+ required
+# ============================================================================
+
+# Core Framework
+fastapi>=0.124.0
+uvicorn>=0.38.0
+pydantic>=2.0.0
+
+# Environment & Configuration
+python-dotenv>=1.0.0
+
+# HTTP & Web Scraping
+requests>=2.32.0
+beautifulsoup4>=4.14.0
+lxml>=6.0.0
+html5lib>=1.1
+
+# External API Clients
+newsapi-python>=0.2.7
+arxiv>=2.3.0
+PyGithub>=2.8.0
+
+# AI/ML Libraries
+transformers>=4.57.0
+torch>=2.9.0
+sentence-transformers>=5.1.0
+keybert>=0.9.0
+scikit-learn>=1.7.0
+numpy>=2.3.0
+
+# Document Processing
+PyPDF2>=3.0.0
+python-docx>=1.2.0
+
+# Optional: UI (only if using Gradio interface)
+gradio>=6.0.0
+
+# Testing
+pytest>=9.0.0

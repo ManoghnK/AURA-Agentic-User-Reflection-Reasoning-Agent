@@ -1,49 +1,229 @@
-# Byte-compiled / optimized / DLL files
+# ============================================================================
+# AURA Project .gitignore
+# ============================================================================
+
+# ============================================================================
+# Environment & Secrets
+# ============================================================================
+.env
+.env.local
+.env.*.local
+venv/
+.venv/
+env/
+ENV/
+*.pem
+*.key
+
+# ============================================================================
+# Python
+# ============================================================================
 __pycache__/
 *.py[cod]
 *$py.class
-
-# C extensions
 *.so
-
-# Distribution / packaging
 .Python
 build/
+develop-eggs/
 dist/
-*.egg-info/
+downloads/
+eggs/
 .eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
 
 # Installer logs
 pip-log.txt
 pip-delete-this-directory.txt
 
 # Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
 .coverage
+.coverage.*
 .cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
 .pytest_cache/
+pytestdebug.log
 
-# Virtual environments
-env/
-venv/
-ENV/
-.env
-
-# IDE/editor folders
+# ============================================================================
+# IDEs & Editors
+# ============================================================================
 .vscode/
 .idea/
-
-# macOS
+*.swp
+*.swo
+*~
 .DS_Store
+*.sublime-project
+*.sublime-workspace
 
+# ============================================================================
+# Jupyter Notebooks
+# ============================================================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+profile_default/
+ipython_config.py
+
+# Keep AURA.ipynb (main Colab notebook)
+!AURA.ipynb
+
+# ============================================================================
+# Node.js / Frontend
+# ============================================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+
+# Production
+build/
+dist/
+
+# Misc frontend
+.turbo
+*.tsbuildinfo
+
+# ============================================================================
 # Logs
+# ============================================================================
 *.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+/tmp/aura-backend.log
 
-# compiled Cython files
-*.c
+# ============================================================================
+# AI/ML Model Cache & Data
+# ============================================================================
+models/
+.cache/
+huggingface/
+.huggingface/
+torch_cache/
+transformers_cache/
+sentence_transformers_cache/
 
-# local config
-/local_settings.py
+# Model downloads (except config)
+*.bin
+*.safetensors
+*.h5
+*.ckpt
+*.pth
+*.pt
+pytorch_model.bin
 
-# modules
-modules/*.pyc
-modules/__pycache__/
+# ============================================================================
+# Gradio
+# ============================================================================
+gradio_cached_examples/
+flagged/
+gradio_tmp/
+
+# ============================================================================
+# Testing
+# ============================================================================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# ============================================================================
+# Type Checking
+# ============================================================================
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+.pyre/
+
+# ============================================================================
+# Documentation Builds
+# ============================================================================
+docs/_build/
+site/
+
+# ============================================================================
+# OS & System
+# ============================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ============================================================================
+# Temporary Files
+# ============================================================================
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# ============================================================================
+# Project Specific
+# ============================================================================
+# User uploaded documents
+uploads/
+user_documents/
+
+# Generated posts
+generated_posts/
+drafts/
+
+# Session data (if persisted)
+sessions/
+*.session
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Academic documentation (internal use only)
+academic-documentation/
+
+# ============================================================================
+# Keep Important Files
+# ============================================================================
+# Ensure these are NOT ignored
+!.env.example
+!.gitignore
+!README.md
+!requirements.txt
+!package.json
+!package-lock.json
